@@ -42,6 +42,10 @@ The Breakout board makes it easy to mount and scrrew down and it has a Step 3D m
 This carrier board pulls the CC1 and CC2 pins to GND through 5.11 kΩ termination resistors, making the port a Sink and a UFP by default 
 100 LED's roughly draw 100mA from the USB. The design has been tested with up to 140 LED (2 strips of 70 LED)
 
+## OLED Display
+Basic statisics is displayed I2C OLED-128x64 monochrome Display.
+![image](https://user-images.githubusercontent.com/111562616/190846153-959802b3-cb55-4cfe-a29b-631b8da3eb4c.png)
+
 ## RGB LED strip
 WS2812B strip has three soldering pads at both ends. You can solder header pins, wires, or three-pin connectors at those soldering pads. At the starting of the strip, it has VCC, Ground, and Din pins, and at the end of the strip, it has VCC, Ground, and Dout pins.
 https://www.circuitgeeks.com/ws2812b-addressable-rgb-led-strip-with-arduino/
