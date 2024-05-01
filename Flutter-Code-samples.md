@@ -4,3 +4,12 @@ Send Value over Flutter
 Filter and connect to BLE Device with specific name and service
 * https://github.com/antigones/flutter_arduino_nano_33_ble/blob/subscription/flutter/lib/BLEProvider.dart
 
+Send single instruction and read value
+* https://github.com/sonnny/picow_bluetooth_2way_comms/blob/main/flutter/main.dart
+
+
+Flutter Plugins
+- https://pub.dev/packages/flutter_reactive_ble
+
+Packet array Builder
+https://github.com/sonnny/dcc_flutter_raspi_pico/blob/main/flutter/blecontroller.dart
