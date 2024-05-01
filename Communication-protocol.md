@@ -1,14 +1,14 @@
 ### From Mobile to Controller 
 * Server/Service
-  * SERVICE_UUID        "d96c6f55-a979-4f3c-9e29-af1d0def2750"
+  * SERVICE_UUID: "d7204ebc-4bc5-4a6a-a7e5-7a86f998b7a9"
 
 * Notify & Read
-  * CHARACTERISTIC_UUID "7ecc1900-6664-488f-bab1-5abc78e5ff09"
+  * CHARACTERISTIC_UUID: "59da6d93-99c4-48c0-8a6e-d02dfe235787"
   * Transmits HRM Data (notify)
   * Read response of Settings data
 
 * Write
-  * WRITE_CHARACTERISTIC_UUID "45c00f8e-e43e-4e6d-aba1-a5fe2e4e6822"
+  * WRITE_CHARACTERISTIC_UUID "9be42785-94ae-4c1b-aa02-cd87c1c647c8"
   * updates settings
 
 ### From Controller to HRM (get BLE HRM)
