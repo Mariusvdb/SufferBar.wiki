@@ -1,8 +1,8 @@
 # Primary Functions
 * Communicate with LED controller over ZBLE
 * Set Parameters
-* * LED Count
-* * LED Modes
+* > LED Count
+> LED Modes
 * Set HR Zones
 * * Min
 * * Max
