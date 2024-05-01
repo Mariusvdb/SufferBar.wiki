@@ -13,3 +13,6 @@ Flutter Plugins
 
 Packet array Builder
 https://github.com/sonnny/dcc_flutter_raspi_pico/blob/main/flutter/blecontroller.dart
+
+Permissions handling
+https://stackoverflow.com/questions/77213809/flutter-bluetooth-permissions-issue-on-android-13-unable-to-scan-for-devices
