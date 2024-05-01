@@ -1,4 +1,4 @@
-# Primary Functions
+# Primary Functional Requirements
 
 ### Communicate with LED controller over BLE
 * * Find Controller and connect
@@ -30,9 +30,6 @@
 * Z1, Z2, Z3, Z4, Z5
 
 
+----
 
-
-
-
-
-- 
+ 
