@@ -1,5 +1,0 @@
-# Primary Functions
-- Communicate with LED controller
-- Set LED mode
-
-- 
