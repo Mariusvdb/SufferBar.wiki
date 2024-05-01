@@ -2,7 +2,7 @@
 **Core BLE Logic flow for connection and scanning** 
 https://github.com/dong-higenis/flutter_ble_scan_example/blob/main/example_5/lib/device_screen.dart
 
-**Permissions handling** 
+**Permissions handling**
 https://stackoverflow.com/questions/77213809/flutter-bluetooth-permissions-issue-on-android-13-unable-to-scan-for-devices
 
 **Send Value over Flutter ** 
