@@ -11,7 +11,7 @@
 **Filter and connect to BLE Device with specific name and service (flutter_reactive_ble)**
 - Https://github.com/antigones/flutter_arduino_nano_33_ble/blob/subscription/flutter/lib/BLEProvider.dart
 
-**Services and characteristics handling (flutter_blue)
+**Services and characteristics handling (flutter_blue)**
 - https://github.com/CodeMinion/BLE-Etekcity-Scale/blob/master/lib/main.dart
 
 **Send single instruction and read value (flutter_reactive_ble)** 
